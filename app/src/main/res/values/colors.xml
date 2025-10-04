@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Light Mode -->
+    <color name="bg_light">#FAFAFA</color>
+    <color name="text_light">#212121</color>
+    <color name="hint_light">#757575</color>
+    <color name="accent_light">#FF9800</color>
+    <color name="button_light">#FF5722</color>
+
+    <!-- Warna Dark Mode -->
+    <color name="bg_dark">#121212</color>
+    <color name="text_dark">#FFFFFF</color>
+    <color name="hint_dark">#BDBDBD</color>
+    <color name="accent_dark">#FFB74D</color>
+    <color name="button_dark">#E64A19</color>
+</resources>
